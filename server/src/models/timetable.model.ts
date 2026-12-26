@@ -2,13 +2,13 @@ import { ObjectId, WithId } from 'mongodb';
 import { getDB } from '../config/db';
 
 export type DayOfWeek =
-  | 'saturday'
-  | 'sunday'
-  | 'monday'
-  | 'tuesday'
-  | 'wednesday'
-  | 'thursday'
-  | 'friday';
+  | 'Saturday'
+  | 'Sunday'
+  | 'Monday'
+  | 'Tuesday'
+  | 'Wednesday'
+  | 'Thursday'
+  | 'Friday';
 
 export interface TimetablePeriod {
   subjectId: ObjectId;

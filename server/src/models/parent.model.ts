@@ -9,8 +9,8 @@ export interface Parent {
   name: string;
   email: string;
   phone: string;
-  occupation: string;
-  address: string;
+  occupation?: string;
+  address?: string;
   studentIds: ObjectId[];
   status: ParentStatus;
   createdAt: Date;

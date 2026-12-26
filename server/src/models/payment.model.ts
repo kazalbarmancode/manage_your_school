@@ -11,7 +11,7 @@ export interface Payment {
   paymentId: string;
   amount: number;
   method: PaymentMethod;
-  transactionId: string;
+  transactionId?: string;
   status: PaymentStatus;
   paidAt?: Date;
   receivedBy: ObjectId;

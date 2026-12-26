@@ -7,7 +7,7 @@ export const studentCreateSchema = z.object({
   studentId: z.string().trim().min(1).max(30),
   name: z.string().trim().min(2).max(100),
   email: z.string().email(),
-  phone: z.string().trim().min(10).max(15),
+  phone: z.string().trim().min(10).max(15).optional(),
   dateOfBirth: dateSchema,
   gender: z.enum(['male', 'female', 'other']),
   section: z.string().trim().min(1).max(20),

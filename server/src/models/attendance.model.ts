@@ -9,7 +9,7 @@ export interface Attendance {
   classId: ObjectId;
   date: Date;
   status: AttendanceStatus;
-  remarks: string;
+  remarks?: string;
   markedBy: ObjectId;
   createdAt: Date;
   updatedAt: Date;
