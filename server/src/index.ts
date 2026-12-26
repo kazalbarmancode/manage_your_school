@@ -1,6 +1,7 @@
 import 'dotenv/config';
 import app from './app';
 import { connectDB } from './config/db';
+import { createIndexes } from './config/indexes';
 import { env } from './config/env';
 
 const PORT = env.PORT;
@@ -8,8 +9,9 @@ const PORT = env.PORT;
 async function start(): Promise<void> {
   try {
     await connectDB();
+    await createIndexes();
   } catch (error) {
-    console.error('Failed to connect to MongoDB:', error instanceof Error ? error.message : String(error));
+    console.error('Failed to initialize database:', error instanceof Error ? error.message : String(error));
     process.exit(1);
   }
 

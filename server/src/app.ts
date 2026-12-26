@@ -32,4 +32,12 @@ app.get('/health', (_req: Request, res: Response) => {
   });
 });
 
+app.get('/', (_req: Request, res: Response) => {
+  res.json({
+    success: true,
+    message: 'Welcome to EduManage API',
+    version: '1.0.0',
+  });
+});
+
 export default app;
